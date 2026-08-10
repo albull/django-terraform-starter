@@ -24,7 +24,7 @@ dependencies = [
 dev = [
     "ruff>=0.9",
     "pytest>=8",
-    "pytest-django>=4.9",
+    "pytest-django>=4.13.0",
 ]
 
 [tool.ruff]
